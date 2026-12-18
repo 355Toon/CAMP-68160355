@@ -1,1 +1,3 @@
-<h1>Profilre - noppadon seephumee</h1>
+<h1>Profilre - Noppadon Seephumee</h1>
+<h1>เกิดวันที่ 12 มิถุนายน พ.ศ 2549</h1>
+<h1>กำลังศึกษาที่มหาวิทยาลัยบูรพา</h1>
